@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!-- Con elementos -->
+
+<usuario>
+    <nombre> sam </nombre>
+    <iden> 1001 </iden>
+    <correo> sam@example.com </correo>
+    <rol> Administrador </rol>
+    <estado> Activo </estado>
+</usuario>

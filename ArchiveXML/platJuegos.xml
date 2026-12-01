@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<plataforma
+    xmlns:vg="https://ejemplo.com/videojuegos"
+    xmlns:usr="https://ejemplo.com/usuarios"
+    xmlns:dev="https://ejemplo.com/desarrolladores">
+
+    <!-- Esto es un test. -->
+
+    <vg:nombre>Steam</vg:nombre>
+    <vg:videojuegos>
+        <vg:videojuego id="9238">
+            <titulo>Earthbound</titulo>
+            <lanzamiento>1995</lanzamiento>
+            <dev:desarrollador>Shigesato Itoi</dev:desarrollador>
+        </vg:videojuego>
+
+        <vg:videojuego id="1124">
+            <titulo>PT</titulo>
+            <lanzamiento>2015</lanzamiento>
+            <dev:desarrollador>Hideo Kojima</dev:desarrollador>
+        </vg:videojuego>
+    </vg:videojuegos>
+
+    <usr:usuario id="20489">
+        <nombre>Samara</nombre>
+        <favoritos>
+            <nombre>Yume Nikki</nombre>
+            <nombre>.Flow</nombre>
+        </favoritos>
+    </usr:usuario>
+
+</plataforma>

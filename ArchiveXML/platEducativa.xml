@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!-- Esta práctica trata sobre los namespaces-->
+
+<edu:plataforma
+    xmlns:edu="https://glub.bubble/educacion"
+    xmlns:usr="https://glub.bubble/usuarios"
+    xmlns:cur="https://glub.bubble/cursos">
+
+    <edu:nombre>EducaME</edu:nombre>
+    <usr:usuario usr:id="15560">
+        <usr:nombre>Carlos</usr:nombre>
+        <matriculas>
+            <cur:curso cur:codigo="2983">
+                <cur:titulo>Programacion</cur:titulo>
+            </cur:curso>
+
+            <cur:curso cur:codigo="1867">
+                <cur:titulo>Sistemas Linux</cur:titulo>
+            </cur:curso>
+        </matriculas>
+    </usr:usuario>
+
+</edu:plataforma>

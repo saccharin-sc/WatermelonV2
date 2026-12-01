@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<usuario id="1001" rol="Administrador" estado="Activo">
+    <nombre> sam </nombre>
+    <correo> sam@example.com </correo>
+</usuario>

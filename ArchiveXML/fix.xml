@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bib:biblioteca 
+    xmlns:bib="https://glub.com/biblioteca"
+    xmlns:aut="https://glub.com/autor">
+
+    <bib:libro id="LIB001">
+        <bib:titulo>El Hobbit</bib:titulo>
+        <aut:autor>J.R.R. Tolkien</aut:autor>
+    </bib:libro>
+
+</bib:biblioteca>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<universidad
+    xmlns:uni="https://hi.com/universidad"
+    xmlns:alu="https://hi.com/alumnado">
+
+    <uni:nombre>Rey Juan Carlos</uni:nombre>
+    <alu:alumno id="2934">
+        <alu:nombre>Josefo</alu:nombre>
+    </alu:alumno>
+</universidad>

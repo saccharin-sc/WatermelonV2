@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!-- Contiene información del videojuego -->
+<videojuego id="vg001" disponible="true">
+    <titulo> Earthbound </titulo>
+    <desarrolladora> APE inc. </desarrolladora>
+    <fechaLanzamiento> 1995 </fechaLanzamiento>
+    <plataformas>
+        <plataforma1> SNES </plataforma1>
+        <plataforma2> GBA </plataforma2>
+        <plataforma3> Nintendo Switch store </plataforma3>
+    </plataformas>
+</videojuego>
